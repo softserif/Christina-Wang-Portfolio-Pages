@@ -7,6 +7,9 @@ function artwork(project, eager = false, workCard = false) {
   if (project.professional) {
     return `<div class="artwork art-image professional-art" style="background:#fff"><img class="cover-image" src="${project.image}" alt="${escapeHTML(project.alt)}" style="object-fit:contain" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></div>`;
   }
+  if (project.id === 'flowerdesk' && workCard) {
+    return `<div class="artwork art-image" style="background:#f0eeeb"><img class="cover-image" src="assets/flowerdesk-junior-bloom.webp" alt="Petal Wrap · six-petal arrangement" style="object-fit:contain" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></div>`;
+  }
   if (project.id === 'corsair-cookie') {
     const source = workCard ? 'assets/corsair-3d.png' : project.image;
     const alt = workCard ? 'AI-assisted 3D visualization of Corsair Cookie, based on Christina Wang’s original design' : project.alt;
