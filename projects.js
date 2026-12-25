@@ -527,12 +527,12 @@ const PROJECTS = [
     "title": "Flower Desk",
     "category": "Product",
     "discipline": "Product design · Modular furniture",
-    "context": "Educational furniture concept · 2021",
+    "context": "Educational furniture concept · 2021–2026",
     "cover": "image",
     "image": "assets/flowerdesk-14089.webp",
     "alt": "Six original wood-PLA desk and chair prototypes arranged in a flower",
-    "summary": "A flower-inspired modular desk system that encourages children to come together, collaborate and explore different ways of learning.",
-    "description": "A modular desk and chair system for younger children, inspired by the geometry of flower petals. Individual units come together in a six-petal flower or rearrange into a variety of configurations.",
+    "summary": "A flower-inspired modular learning desk, developed from original scale prototypes into Petal Wrap for children aged 6–9.",
+    "description": "A modular desk and chair system inspired by the geometry of flower petals, revisited as a children’s library and learning-centre concept.",
     "why": "I wanted to use the everyday classroom as a place to encourage unity and acceptance of differences. By letting children choose how their individual desks connect, the furniture makes collaboration and shared activities a more playful part of the learning environment.",
     "how": "I studied flower petals and corn kernels, simplified their shapes into two complementary desk profiles, and explored paper mockups before modeling the furniture in Shapr3D. Wood-PLA 3D-printed scale models allowed me to visualize the pieces together as a circular flower, a winding group, linear rows and smaller facing pairs.",
     "role": "Concept, furniture design, CAD modeling and physical prototyping · Christina Wang",
@@ -560,6 +560,30 @@ const PROJECTS = [
       [
         "flowerdesk-14113.webp",
         "Three separate groups of two · overhead view"
+      ],
+      [
+        "flowerdesk-junior-birch.webp",
+        "Petal Wrap · natural birch workstation, Blender render"
+      ],
+      [
+        "flowerdesk-junior-chair.webp",
+        "Petal Wrap · curved chair shell and seat detail"
+      ],
+      [
+        "flowerdesk-junior-bloom.webp",
+        "Petal Wrap · six-petal arrangement"
+      ],
+      [
+        "flowerdesk-junior-parallel.webp",
+        "Petal Wrap · side-by-side arrangement"
+      ],
+      [
+        "flowerdesk-junior-facing.webp",
+        "Petal Wrap · three facing pairs"
+      ],
+      [
+        "flowerdesk-junior-library.webp",
+        "Petal Wrap · illustrative children’s learning-centre context"
       ]
     ],
     "deliverables": [
@@ -567,7 +591,10 @@ const PROJECTS = [
       "Paper form mockups",
       "Shapr3D CAD models",
       "Wood-PLA 3D-printed scale models",
-      "Modular arrangement studies"
+      "Modular arrangement studies",
+      "AI-assisted anthropometric research and ergonomic concept studies",
+      "Editable Blender meshes and natural birch visualizations",
+      "12-slide design development presentation"
     ],
     "decisions": [
       [
@@ -583,7 +610,19 @@ const PROJECTS = [
         "Scale models make the relationship between the tabletop, chair and adjoining desks visible from multiple angles."
       ]
     ],
-    "note": "2021 concept and scale-prototype study. Prototype dimensions: 4.25 × 4 × 2 inches. The photographed objects are scale models, not manufactured full-size classroom furniture."
+    "note": "The original 2021 photographed objects are scale models (4.25 × 4 × 2 inches). The 2026 Petal Wrap images are AI-assisted Blender concept renders, not manufactured furniture. Proposed dimensions, material construction, movement clearance and ergonomic fit require physical validation.",
+    "lore": [
+      [
+        "2026 development — Petal Wrap",
+        "I revisited the original 2021 prototype for children aged 6–9, exploring seated body proportions, leg clearance and a curved seat shell. With AI-assisted research and Blender modeling, three chair directions were investigated before refining the original petal identity into the Petal Wrap concept."
+      ],
+      [
+        "Natural birch material direction",
+        "Pale birch veneer, visible laminated edges and an understated oat-toned seat introduce a calm Scandinavian-inspired design direction for reading spaces. The revised digital models can be arranged side by side, in facing pairs or around a six-petal centre."
+      ]
+    ],
+    "link": "assets/flowerdesk-junior-presentation.pdf",
+    "linkLabel": "View design development presentation (PDF)"
   },
   {
     "id": "ardion",
