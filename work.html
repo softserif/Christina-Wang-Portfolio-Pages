@@ -78,6 +78,18 @@
   @media (prefers-reduced-motion: reduce) {
     .work-page .row-link, .work-page .row-link span { transition: none; }
   }
+  /* Consistent square project thumbnails in every viewport and layout. */
+  .work-page .project-grid .project-card .artwork {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+  .work-page .project-grid .project-card .artwork img[src$="flowerdesk-junior-bloom.webp"] {
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important;
+    object-position: center;
+  }
 </style>
 <link rel="stylesheet" href="i18n.css?v=2">
 <script src="i18n.js?v=3" defer></script>
