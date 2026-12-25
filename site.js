@@ -16,7 +16,7 @@ function artwork(project, eager = false, workCard = false) {
     return `<div class="artwork art-image corsair-art" style="background:${workCard ? '#e5c19c' : '#fff'}"><img class="cover-image" src="${source}" alt="${escapeHTML(alt)}" style="object-fit:${workCard ? 'cover' : 'contain'};object-position:center 45%" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></div>`;
   }
   if (project.id === 'arthregen' && workCard) {
-    return `<div class="artwork art-image"><img class="cover-image" src="assets/arthregen-selected-web.svg" alt="ArthRegen website homepage art direction" style="object-position:top" fetchpriority="high" decoding="async"></div>`;
+    return `<div class="artwork art-image" style="background:#fff"><img class="cover-image" src="assets/arthregen-mark.svg" alt="ArthRegen logo and wordmark" style="width:100%;height:100%;box-sizing:border-box;padding:12%;object-fit:contain;object-position:center" fetchpriority="high" decoding="async"></div>`;
   }
   if (project.id === 'arthregen') {
     return `<div class="artwork brand-composition"><div class="brand-mark-panel"><img src="assets/arthregen-mark.svg" alt="ArthRegen logo"></div><div class="brand-application"><img src="${project.image}" alt="${escapeHTML(project.alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}></div></div>`;
